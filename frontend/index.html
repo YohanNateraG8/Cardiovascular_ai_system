@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8" />
+    <title>Riesgo Cardiovascular</title>
+    <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+    <div class="card">
+        <h2>Predicción de riesgo cardiovascular</h2>
+
+        <label>Edad (años)</label>
+        <input type="number" id="age" step="1" />
+
+        <label>Sexo (1 = Hombre, 2 = Mujer)</label>
+        <input type="number" id="gender" step="1" />
+
+        <label>Altura (cm)</label>
+        <input type="number" id="height" step="0.1" />
+
+        <label>Peso (kg)</label>
+        <input type="number" id="weight" step="0.1" />
+
+        <label>Presión sistólica (ap_hi)</label>
+        <input type="number" id="ap_hi" step="1" />
+
+        <label>Presión diastólica (ap_lo)</label>
+        <input type="number" id="ap_lo" step="1" />
+
+        <label>Colesterol (1=normal, 2=alto, 3=muy alto)</label>
+        <input type="number" id="cholesterol" step="1" />
+
+        <label>Glucosa (1=normal, 2=alto, 3=muy alto)</label>
+        <input type="number" id="gluc" step="1" />
+
+        <label>¿Fuma? (0=no, 1=sí)</label>
+        <input type="number" id="smoke" step="1" />
+
+        <label>¿Consume alcohol? (0=no, 1=sí)</label>
+        <input type="number" id="alco" step="1" />
+
+        <label>¿Es físicamente activo? (0=no, 1=sí)</label>
+        <input type="number" id="active" step="1" />
+
+        <button type="button" onclick="predecir()">Predecir</button>
+
+        <div id="resultado"></div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
