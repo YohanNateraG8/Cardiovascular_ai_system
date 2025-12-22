@@ -18,6 +18,8 @@ Incluye:
 - Dependencias en `backend/requirements.txt`
 
 ## Cómo ejecutar (Backend)
+
+Abrir la terminal
 ``` bash
 cd backend
 python -m venv .venv
@@ -27,8 +29,12 @@ source .venv/bin/activate   # Mac/Linux
 pip install -r requirements.txt
 uvicorn main:app --reload
 ```
-
-
+## Cómo ejecutar (Frontend)
+Abrir otra terminal
+``` bash
+cd frontend
+python -m http.server 5500
+```
 
 
 
