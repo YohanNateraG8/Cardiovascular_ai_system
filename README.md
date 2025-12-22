@@ -35,6 +35,14 @@ Abrir otra terminal
 cd frontend
 python -m http.server 5500
 ```
+## Prueba Backend
+abrir Postman
+
+POST 
+``` bash 
+http://127.0.0.1:8000/predecir
+```
+Content-Type: application/json
 
 ## Valores para prueba
 
