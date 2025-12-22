@@ -48,7 +48,7 @@ http://127.0.0.1:8000/predecir
 ```
 Body - raw - Content-Type: application/json
 
-## Valores para prueba (FROTEND - BACKEND)
+## Valores para prueba (FRONTEND - BACKEND)
 
 Caso bajo
 ``` bash
