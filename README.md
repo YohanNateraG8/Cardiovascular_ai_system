@@ -35,12 +35,12 @@ Abrir otra terminal
 cd frontend
 python -m http.server 5500
 ```
-Abrir en chrome/Firefox/Edge
+Abrir en Chrome/Firefox/Edge
 ``` bash
 http://127.0.0.1:5500/
 ```
 ## Prueba Backend
-abrir Postman
+Abrir Postman
 
 POST 
 ``` bash 
