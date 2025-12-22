@@ -36,5 +36,17 @@ cd frontend
 python -m http.server 5500
 ```
 
+## Valores para prueba
 
+Caso bajo
+
+age=25, gender=2, height=170, weight=60, ap_hi=110, ap_lo=70, chol=1, gluc=1, smoke=0, alco=0, active=1
+
+Caso medio
+
+age=50, gender=1, height=170, weight=82, ap_hi=135, ap_lo=85, chol=2, gluc=1, smoke=0, alco=0, active=1
+
+Caso alto (crítico)
+
+age=62, gender=1, height=165, weight=95, ap_hi=180, ap_lo=110, chol=3, gluc=3, smoke=1, alco=1, active=0
 
