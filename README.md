@@ -42,7 +42,7 @@ POST
 ``` bash 
 http://127.0.0.1:8000/predecir
 ```
-Content-Type: application/json
+Body - raw - Content-Type: application/json
 
 ## Valores para prueba (FROTEND - BACKEND)
 
