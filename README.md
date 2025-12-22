@@ -1,0 +1,28 @@
+# Cardiovascular AI System (Riesgo Cardiovascular)
+
+Sistema de predicción de riesgo cardiovascular usando Machine Learning, integrado con un **backend en FastAPI** y un **frontend web** para ingresar datos y obtener la probabilidad + nivel de riesgo.
+
+Incluye:
+* Entrenamiento y evaluación del modelo en notebook
+* Modelo exportado (`model.pkl`) para consumo desde el backend
+* Interfaz web simple (HTML/CSS/JS) conectada al endpoint `/predecir`
+
+## Estructura del proyecto
+- `backend/` -> API FastAPI + `model.pkl` + `requirements.txt`
+- `frontend/` -> `index.html`, `styles.css`, `app.js`
+- `dataset/` -> `cardio_train.csv`
+- `notebook/` -> `heart.ipynb` (EDA, entrenamiento, métricas, SHAP, export)
+
+## Requisitos
+- Python 3.10+ (recomendado)
+- Dependencias en `backend/requirements.txt`
+
+## Cómo ejecutar (Backend)
+```bash
+cd backend
+python -m venv .venv
+source .venv/bin/activate   # Mac/Linux
+# .venv\Scripts\activate    # Windows
+
+pip install -r requirements.txt
+uvicorn main:app --reload
